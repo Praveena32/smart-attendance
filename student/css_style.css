@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Premium Styling System Tokens */
+:root {
+    --bg-dark: #030712;
+    --card-bg: rgba(17, 24, 39, 0.55);
+    --card-border: rgba(255, 255, 255, 0.06);
+    --text-primary: #f9fafb;
+    --text-secondary: #9ca3af;
+    --text-muted: #6b7280;
+    --primary-color: #6366f1;
+    --secondary-color: #4f46e5;
+    --accent-cyan: #06b6d4;
+    --success-color: #10b981;
+    --danger-color: #f43f5e;
+    --warning-color: #f59e0b;
+    --glow-primary: rgba(99, 102, 241, 0.18);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #030712;
+}
+::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #374151;
+}
+
+/* General Layout overrides */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    background: radial-gradient(circle at top, #111827 0%, #030712 100%) no-repeat !important;
+    background-attachment: fixed !important;
+    color: var(--text-primary) !important;
+    min-height: 100vh;
+}
+
+/* Login Page Theme Override */
+.login-page {
+    background: radial-gradient(circle at top, #1e1b4b 0%, #030712 100%) no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.login-page .card {
+    background: rgba(17, 24, 39, 0.75) !important;
+    backdrop-filter: blur(24px) !important;
+    -webkit-backdrop-filter: blur(24px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+}
+
+.login-page .card-header {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    padding: 28px 24px !important;
+    border-radius: 23px 23px 0 0 !important;
+}
+
+.login-page .card-header h3 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.login-page .card-header p {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+/* Form Styling overrides */
+.form-control {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: var(--text-primary) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 0.95rem !important;
+    font-family: inherit !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.25) !important;
+    outline: none !important;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 0.8 !important;
+}
+
+.form-label {
+    color: var(--text-secondary) !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+    color: var(--text-primary) !important;
+}
+
+.text-muted {
+    color: var(--text-secondary) !important;
+}
+
+/* Navbars & Footers */
+.navbar {
+    background: rgba(17, 24, 39, 0.65) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 18px 0 !important;
+}
+
+.navbar-brand {
+    font-weight: 800 !important;
+    font-size: 1.4rem !important;
+    letter-spacing: -0.5px !important;
+    background: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+.navbar-brand i {
+    background: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+/* Standard Premium Card */
+.card {
+    background: var(--card-bg) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid var(--card-border) !important;
+    border-radius: 20px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    overflow: hidden !important;
+    color: var(--text-primary) !important;
+}
+
+.card:hover {
+    transform: translateY(-6px) !important;
+    border-color: rgba(99, 102, 241, 0.3) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.45), 0 0 20px rgba(99, 102, 241, 0.08) !important;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 12px !important;
+    padding: 12px 24px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.2px !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.4), 0 0 10px rgba(99, 102, 241, 0.2) !important;
+}
+
+.btn-light.text-danger {
+    background: rgba(244, 63, 94, 0.1) !important;
+    border: 1px solid rgba(244, 63, 94, 0.2) !important;
+    color: var(--danger-color) !important;
+}
+
+.btn-light.text-danger:hover {
+    background: var(--danger-color) !important;
+    color: white !important;
+    box-shadow: 0 10px 20px -5px rgba(244, 63, 94, 0.4) !important;
+    transform: translateY(-2px) !important;
+}
+
+.btn-outline-secondary {
+    background: rgba(255, 255, 255, 0.02) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: var(--text-secondary) !important;
+}
+
+.btn-outline-secondary:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: white !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Subject Card specific */
+.subject-card {
+    border-left: 6px solid var(--primary-color) !important;
+}
+
+.subject-card.live {
+    border-left-color: var(--success-color) !important;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.06) 0%, var(--card-bg) 100%) !important;
+}
+
+.subject-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-cyan) 100%) !important;
+    color: white !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 1.15rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 8px 16px rgba(99, 102, 241, 0.2) !important;
+}
+
+/* Live Badge with Pulse styling */
+.live-badge {
+    background-color: var(--success-color) !important;
+    color: white !important;
+    padding: 6px 12px !important;
+    border-radius: 50px !important;
+    font-weight: 800 !important;
+    font-size: 0.7rem !important;
+    letter-spacing: 0.5px !important;
+    animation: pulse-green-badge 2s infinite !important;
+}
+
+@keyframes pulse-green-badge {
+    0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}
+
+/* Attendance Progress Circle styling */
+.progress-circle {
+    width: 160px !important;
+    height: 160px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4), 0 0 20px rgba(99, 102, 241, 0.08) !important;
+    transition: all 0.3s ease !important;
+}
+
+.progress-circle span {
+    background: #0b0f19 !important; /* Matches dark context */
+    width: 130px !important;
+    height: 130px !important;
+    color: var(--text-primary) !important;
+    font-size: 1.8rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Alerts */
+.alert {
+    border-radius: 12px !important;
+    padding: 16px 20px !important;
+    font-weight: 500 !important;
+    border: none !important;
+}
+
+.alert-success {
+    background: rgba(16, 185, 129, 0.1) !important;
+    color: var(--success-color) !important;
+    border-left: 4px solid var(--success-color) !important;
+}
+
+.alert-danger {
+    background: rgba(244, 63, 94, 0.1) !important;
+    color: var(--danger-color) !important;
+    border-left: 4px solid var(--danger-color) !important;
+}
+
+.alert-warning {
+    background: rgba(245, 158, 11, 0.1) !important;
+    color: var(--warning-color) !important;
+    border-left: 4px solid var(--warning-color) !important;
+}
+
+/* Footer Styling */
+footer {
+    background: rgba(17, 24, 39, 0.8) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 24px 0 !important;
+    color: var(--text-secondary) !important;
+}
+
+footer h5 {
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+}

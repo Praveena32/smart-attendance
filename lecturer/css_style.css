@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Premium Styling System Tokens */
+:root {
+    --bg-dark: #030712;
+    --card-bg: rgba(17, 24, 39, 0.55);
+    --card-border: rgba(255, 255, 255, 0.06);
+    --text-primary: #f9fafb;
+    --text-secondary: #9ca3af;
+    --text-muted: #6b7280;
+    --primary-color: #6366f1;
+    --secondary-color: #4f46e5;
+    --accent-cyan: #06b6d4;
+    --success-color: #10b981;
+    --danger-color: #f43f5e;
+    --warning-color: #f59e0b;
+    --info-color: #3b82f6;
+    --glow-primary: rgba(99, 102, 241, 0.18);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #030712;
+}
+::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #374151;
+}
+
+/* Base Body Override */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    background: radial-gradient(circle at top, #111827 0%, #030712 100%) no-repeat !important;
+    background-attachment: fixed !important;
+    color: var(--text-primary) !important;
+    min-height: 100vh;
+}
+
+/* Login Page Theme Override */
+.login-page {
+    background: radial-gradient(circle at top, #1e1b4b 0%, #030712 100%) no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.login-page .card {
+    background: rgba(17, 24, 39, 0.75) !important;
+    backdrop-filter: blur(24px) !important;
+    -webkit-backdrop-filter: blur(24px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+}
+
+.login-page .card-header {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    padding: 28px 24px !important;
+    border-radius: 23px 23px 0 0 !important;
+}
+
+.login-page .card-header h3 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Inline Navigation Override */
+nav[style*="background-color: #87CEEB"] {
+    background: rgba(17, 24, 39, 0.65) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 18px 30px !important;
+}
+
+/* Brand styling in nav */
+nav div div[style*="color: white"] {
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+    background: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+nav div div[style*="color: white"] i {
+    background: linear-gradient(135deg, #818cf8 0%, #22d3ee 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+/* Logout Button in nav */
+nav a[href="logout.php"] {
+    background-color: rgba(244, 63, 94, 0.15) !important;
+    border: 1px solid rgba(244, 63, 94, 0.25) !important;
+    color: var(--danger-color) !important;
+    border-radius: 12px !important;
+    padding: 10px 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+nav a[href="logout.php"]:hover {
+    background-color: var(--danger-color) !important;
+    color: white !important;
+    box-shadow: 0 8px 20px rgba(244, 63, 94, 0.35) !important;
+    transform: translateY(-2px);
+}
+
+/* Welcome Card Override (handles both inline style variants) */
+.main-wrapper div[style*="background: white"],
+div[style*="box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08)"] {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--card-border) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25) !important;
+    padding: 30px !important;
+    color: var(--text-primary) !important;
+}
+
+/* Welcome Card Typography & Icons */
+div[style*="box-shadow: 0 2px 15px"] h1,
+div[style*="box-shadow: 0 2px 15px"] h2 {
+    color: var(--text-primary) !important;
+    font-weight: 800 !important;
+}
+
+div[style*="box-shadow: 0 2px 15px"] p {
+    color: var(--text-secondary) !important;
+}
+
+div[style*="box-shadow: 0 2px 15px"] i[style*="color: #667eea"] {
+    color: var(--primary-color) !important;
+    text-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+}
+
+/* Subject Grid Card overriding */
+.subject-card-link {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--card-border) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    padding: 30px !important;
+    color: var(--text-primary) !important;
+}
+
+.subject-card-link:hover {
+    transform: translateY(-6px) !important;
+    border-color: rgba(99, 102, 241, 0.3) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.45), 0 0 20px rgba(99, 102, 241, 0.08) !important;
+}
+
+.subject-card-link h3 {
+    color: var(--text-primary) !important;
+    font-weight: 800 !important;
+}
+
+.subject-card-link p {
+    color: var(--text-secondary) !important;
+}
+
+/* Forms and Inputs */
+.form-control {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: var(--text-primary) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.25) !important;
+    outline: none !important;
+}
+
+.form-label {
+    color: var(--text-secondary) !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Standard cards inside manage panels */
+.card {
+    background: var(--card-bg) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid var(--card-border) !important;
+    border-radius: 20px !important;
+    transition: all 0.3s ease !important;
+    overflow: hidden !important;
+    color: var(--text-primary) !important;
+}
+
+.card-header {
+    background: rgba(255, 255, 255, 0.02) !important;
+    border-bottom: 1px solid var(--card-border) !important;
+    padding: 20px 24px !important;
+}
+
+.card-header h5 {
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+}
+
+.card-header.bg-primary {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%) !important;
+    border-bottom: none !important;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 12px !important;
+    padding: 12px 24px !important;
+    font-weight: 700 !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.4) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px -5px rgba(244, 63, 94, 0.4) !important;
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-info:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px -5px rgba(14, 165, 233, 0.4) !important;
+    color: white !important;
+}
+
+.btn-outline-secondary {
+    background: rgba(255, 255, 255, 0.02) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: var(--text-secondary) !important;
+}
+
+.btn-outline-secondary:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: white !important;
+    transform: translateY(-2px) !important;
+}
+
+.btn-outline-primary {
+    border-color: var(--primary-color) !important;
+    color: #818cf8 !important;
+    background: rgba(99, 102, 241, 0.05) !important;
+    border-radius: 8px !important;
+    padding: 6px 16px !important;
+}
+
+.btn-outline-primary:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Tables design */
+.table {
+    color: var(--text-primary) !important;
+}
+
+.table > :not(caption) > * > * {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--card-border) !important;
+    padding: 16px 20px !important;
+    color: var(--text-primary) !important;
+}
+
+.table-light {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+.table-light th {
+    color: var(--text-secondary) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.5px !important;
+    border-bottom: 1px solid var(--card-border) !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.025) !important;
+}
+
+/* Report Table Overrides (stripping light bootstrap color classes) */
+tr.attendance-high,
+.table-hover tbody tr.attendance-high:hover {
+    background-color: rgba(16, 185, 129, 0.08) !important;
+}
+
+tr.attendance-medium,
+.table-hover tbody tr.attendance-medium:hover {
+    background-color: rgba(245, 158, 11, 0.08) !important;
+}
+
+tr.attendance-low,
+.table-hover tbody tr.attendance-low:hover {
+    background-color: rgba(244, 63, 94, 0.08) !important;
+}
+
+/* Badges */
+.badge {
+    padding: 6px 12px !important;
+    border-radius: 50px !important;
+    font-weight: 700 !important;
+}
+
+.bg-success {
+    background-color: rgba(16, 185, 129, 0.15) !important;
+    color: var(--success-color) !important;
+    border: 1px solid rgba(16, 185, 129, 0.25) !important;
+}
+
+.bg-secondary {
+    background-color: rgba(156, 163, 175, 0.15) !important;
+    color: var(--text-secondary) !important;
+    border: 1px solid rgba(156, 163, 175, 0.25) !important;
+}
+
+.bg-danger {
+    background-color: rgba(244, 63, 94, 0.15) !important;
+    color: var(--danger-color) !important;
+    border: 1px solid rgba(244, 63, 94, 0.25) !important;
+}
+
+.bg-warning {
+    background-color: rgba(245, 158, 11, 0.15) !important;
+    color: var(--warning-color) !important;
+    border: 1px solid rgba(245, 158, 11, 0.25) !important;
+}
+
+/* Pulse animation for live classes */
+.animate-pulse, .text-success.animate-pulse {
+    animation: pulse-green-glow 2s infinite !important;
+}
+
+@keyframes pulse-green-glow {
+    0% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(16, 185, 129, 0.5);
+    }
+    50% {
+        opacity: 0.6;
+        text-shadow: 0 0 15px rgba(16, 185, 129, 0.8);
+    }
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(16, 185, 129, 0.5);
+    }
+}
+
+/* Footer Styling */
+footer {
+    background: rgba(17, 24, 39, 0.8) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding: 24px 0 !important;
+    color: var(--text-secondary) !important;
+}
+
+footer h5 {
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+}

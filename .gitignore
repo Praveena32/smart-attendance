@@ -1,0 +1,9 @@
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# macOS specific files
+__MACOSX/
+
+# Logs
+*.log
